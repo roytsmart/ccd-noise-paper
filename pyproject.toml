@@ -16,7 +16,7 @@ classifiers = [
 dependencies = [
     "pylatex",
     "aastex~=0.4.0",
-    "optika @ git+https://github.com/sun-data/optika.git@main",
+    "optika~=4.0",
 ]
 dynamic = ["version"]
 
